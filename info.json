@@ -1,0 +1,14 @@
+{
+	"name": "zzzz_rockets_launch_stacks",
+	"version": "1.1.0",
+	"title": "Rockets Launch Stacks",
+	"author": "hopefuldecay",
+	"factorio_version": "2.1",
+	"dependencies": [
+	"base >= 1.1.80",
+	"space-age"
+	
+	],
+	"description": "Makes it so that rockets can always launch at least a full stack of any item. Can also modify rocket launch cost.",
+	"contact": "https://discord.com/users/104021452885327872"
+}
