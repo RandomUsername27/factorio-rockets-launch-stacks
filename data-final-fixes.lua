@@ -26,9 +26,10 @@ function table.contains(table, element)
     return false
 end
 
-for category, _ in pairs(data.raw) do
-    log("Rockets Launch Stacks INFO: item category: ".. tostring(category).. " found")
-end
+-- Some messing around to log all valid categories
+--for category, _ in pairs(data.raw) do
+--    log("Rockets Launch Stacks INFO: item category: ".. tostring(category).. " found")
+--end
 
 -- Loop through items and check flags
 if itemTypes then
